@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#efdde0">
+    <title>KamarWeb Indonesia | Wedding Digital Solution</title>
+    <meta name="description" content="Solusi digital untuk bisnis wedding: website, katalog kebaya, dashboard, dan alur reservasi. Rencanakan kebutuhan bisnis Anda bersama Kamarweb Indonesia.">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="KamarWeb Indonesia">
+    <meta property="og:title" content="KamarWeb Indonesia | Wedding Digital Solution">
+    <meta property="og:description" content="Dari website dan katalog hingga dashboard dan alur reservasi. Solusi digital untuk cara bisnis wedding Anda bekerja.">
+    <meta property="og:image" content="/images/og-cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preload" as="font" href="/build/assets/instrument-sans-400-normal-DRC__1Mx.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/instrument-sans-500-normal-Dk9ku72i.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/instrument-sans-600-normal-B7fBEWYG.woff2" type="font/woff2" crossorigin="anonymous" />
+<style>
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-400-normal-DRC__1Mx.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-400-normal-D1W7dsQl.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-500-normal-Dk9ku72i.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-500-normal-Z6ESRlEs.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-600-normal-B7fBEWYG.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/instrument-sans-600-normal-B9e8oLYv.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-instrument-sans: "Instrument Sans";
+}
+
+.font-instrument-sans {
+  font-family: var(--font-instrument-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-CoRpgMWe.css" /><link rel="modulepreload" as="script" href="/build/assets/app-D9HzBT14.js" /><link rel="stylesheet" href="/build/assets/app-CoRpgMWe.css" /><script type="module" src="/build/assets/app-D9HzBT14.js"></script></head>
+<body class="wedding-digital">
+    <a href="#main" class="skip-link">Lewati ke konten utama</a>
+    <header class="site-header" id="site-header">
+    <div class="container navbar">
+        <a class="brand" href="#home" aria-label="Kamarweb Indonesia — Home">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M5 17.5 18 7l13 10.5M9 15v14h18V15M15 29v-8h6v8" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.2 2.5"/></svg></span>
+    <span>KamarWeb<span class="brand-country">INDONESIA</span></span>
+</a>
+        <nav id="main-navigation" aria-label="Navigasi utama">
+            <a href="#home"  aria-current="location" >Home</a><a href="#layanan" >Layanan</a><a href="#portfolio" >Portofolio</a><a href="#proses" >Proses</a><a href="#tentang" >Tentang Kami</a><a href="#faq" >FAQ</a><a href="#kontak" >Kontak</a>            <a class="button button-primary nav-cta mobile-nav-cta"
+   href="https://wa.me/6283144509988?text=Halo%20Kamarweb%20Indonesia%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website."  target="_blank" rel="noopener noreferrer"    >
+     Konsultasi Solusi Digital<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+ </a>
+        </nav>
+        <div class="navbar-actions">
+            <div class="consultation-slide desktop-nav-cta">
+                <a class="button button-primary nav-cta consultation-slide-link"
+   href="https://wa.me/6283144509988?text=Halo%20Kamarweb%20Indonesia%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website."  target="_blank" rel="noopener noreferrer"    >
+     Mulai Konsultasi<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+ </a>
+                <input class="consultation-slide-input" type="range" min="0" max="100" value="0" step="5" aria-label="Geser ke kanan untuk mulai konsultasi" aria-valuetext="Geser sampai ujung kanan untuk membuka konsultasi" hidden>
+                <span class="consultation-slide-label" aria-hidden="true" hidden>Mulai Konsultasi</span>
+            </div>
+            <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Buka menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+        </div>
+    </div>
+</header>
+    <main id="main">
+        <section id="home" class="digital-hero" aria-labelledby="digital-hero-title">
+    <div class="container digital-hero-layout">
+        <div class="digital-hero-copy">
+            <p class="eyebrow">KAMARWEB / WEDDING DIGITAL SOLUTION</p>
+            <h1 id="digital-hero-title">Cerita indah Anda.<br><em>Didukung digital.</em></h1>
+            <p class="digital-hero-description">Dari karya yang ingin ditampilkan hingga layanan yang perlu dikelola. Kami membantu bisnis wedding Anda melalui website, katalog digital, dashboard, dan alur reservasi.</p>
+            <div class="digital-hero-actions">
+                <a href="#kontak" class="button button-dark">Diskusikan kebutuhan Anda<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+                <a href="#layanan" class="text-link">Temukan solusi Anda</a>
+            </div>
+            <div class="digital-hero-footnote"><span>Dirancang untuk</span><p>MUA &amp; bridal · Dekorasi wedding · Rental kebaya</p></div>
+        </div>
+        <figure class="digital-hero-portrait digital-hero-showcase">
+            <div class="website-devices">
+                <div class="website-laptop">
+                    <div class="website-laptop-screen">
+                        <img src="/images/sancea-desktop.png" alt="Tampilan desktop website Sancea Kebaya &amp; Makeup" width="1440" height="960" fetchpriority="high">
+                    </div>
+                    <div class="website-laptop-base" aria-hidden="true"></div>
+                </div>
+                <div class="website-phone">
+                    <img src="/images/sancea-mobile.png" alt="Tampilan mobile website Sancea Kebaya &amp; Makeup" width="390" height="844">
+                </div>
+            </div>
+            <figcaption><span>WEBSITE WEDDING / DESKTOP &amp; MOBILE</span><strong>Sancea Kebaya &amp; Makeup</strong><a href="https://sancea.id" target="_blank" rel="noopener noreferrer" aria-label="Lihat website Sancea (tab baru)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></figcaption>
+        </figure>
+    </div>
+    <div class="container digital-hero-index"><span>Digital untuk setiap bagian bisnis wedding.</span><a href="#layanan">Jelajahi layanan <span aria-hidden="true">↓</span></a></div>
+</section>
+        <section id="layanan" class="section digital-solutions" aria-labelledby="solutions-title">
+    <div class="container">
+        <div class="digital-section-intro">
+            <p class="eyebrow">01 / PILIHAN SOLUSI</p>
+            <div><h2 id="solutions-title">Sesuai kebutuhan.<br><em>Saling melengkapi.</em></h2><p>Mulai dari yang Anda butuhkan sekarang. Kita tentukan cakupan dan pengembangannya bersama.</p></div>
+        </div>
+        <div class="digital-solutions-list">
+            <article><span class="solution-index">01</span><h3>Website &amp; portofolio</h3><div><p>Perkenalkan karakter bisnis, tampilkan karya, dan rangkum pilihan paket dalam website yang mudah dibagikan.</p><span>Untuk MUA, bridal, dan dekorator wedding</span></div><a href="#portfolio" aria-label="Lihat karya website dan portofolio"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></article>
+            <article><span class="solution-index">02</span><h3>Katalog digital</h3><div><p>Susun koleksi kebaya dengan informasi model dan ukuran agar calon penyewa dapat melihat pilihan sebelum bertanya.</p><span>Untuk koleksi dan layanan rental kebaya</span></div><a href="#kontak" aria-label="Konsultasikan katalog digital"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></article>
+            <article><span class="solution-index">03</span><h3>Dashboard pengelolaan</h3><div><p>Kelola informasi katalog dan produk melalui halaman admin. Fitur disesuaikan dengan kebutuhan operasional Anda.</p><span>Cakupan dashboard disepakati dalam penawaran</span></div><a href="#integrasi" aria-label="Pelajari dashboard pengelolaan"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></article>
+            <article><span class="solution-index">04</span><h3>Alur reservasi</h3><div><p>Arahkan pertanyaan jadwal dan permintaan reservasi ke WhatsApp. Sistem khusus dapat direncanakan sesuai alur bisnis.</p><span>Dari percakapan awal hingga tindak lanjut</span></div><a href="#kontak" aria-label="Konsultasikan alur reservasi"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></article>
+        </div>
+    </div>
+</section>
+        <section id="portfolio" class="section portfolio-section">
+    <div class="container">
+        <div class="digital-section-intro"><p class="eyebrow">02 / KARYA PILIHAN</p><div><h2>Setiap bisnis,<br><em>karakternya sendiri.</em></h2><p>Jelajahi karya kami untuk bisnis wedding. Lihat bagaimana layanan dan karakter tiap brand hadir dalam website mereka.</p></div></div>
+        <p class="sr-only" id="portfolio-status" aria-live="polite"></p>
+        <div class="portfolio-grid"><article class="portfolio-card" data-category="Wedding &amp; Bridal">
+    <div class="project-thumbnail theme-ida-lauw" role="img" aria-label="Logo Ida Lauw Bridal">
+        <span class="demo-label">Client Project</span>
+                    <img class="client-project-logo" src="/images/clients/logoidalauw.jpeg" alt="Logo Ida Lauw Bridal" width="180" height="180" loading="lazy">
+            <span class="client-project-domain">idalauwbridal.com</span>
+            </div>
+    <div class="portfolio-info">
+        <div><p>Wedding &amp; Bridal</p><h3>Ida Lauw Bridal</h3></div>
+                    <a href="https://idalauwbridal.com" class="round-link" target="_blank" rel="noopener noreferrer" aria-label="Lihat website Ida Lauw Bridal (tab baru)">Lihat Website<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+            </div>
+    <p class="portfolio-description">Website bridal untuk menampilkan layanan, karakter brand, dan informasi Ida Lauw Bridal.</p>
+        </article>
+<article class="portfolio-card" data-category="Wedding &amp; Bridal">
+    <div class="project-thumbnail theme-sancea" role="img" aria-label="Logo Sancea Kebaya &amp; Makeup">
+        <span class="demo-label">Client Project</span>
+                    <img class="client-project-logo" src="/images/clients/logosancea.jpeg" alt="Logo Sancea Kebaya &amp; Makeup" width="180" height="180" loading="lazy">
+            <span class="client-project-domain">sancea.id</span>
+            </div>
+    <div class="portfolio-info">
+        <div><p>Wedding &amp; Bridal</p><h3>Sancea Kebaya &amp; Makeup</h3></div>
+                    <a href="https://sancea.id" class="round-link" target="_blank" rel="noopener noreferrer" aria-label="Lihat website Sancea Kebaya &amp; Makeup (tab baru)">Lihat Website<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+            </div>
+    <p class="portfolio-description">Website Sancea Kebaya &amp; Makeup untuk mengenal layanan bridal, kebaya, dan makeup.</p>
+        </article>
+<article class="portfolio-card" data-category="Wedding &amp; Bridal">
+    <div class="project-thumbnail theme-mutiara-wedding" role="img" aria-label="Logo Mutiara Wedding">
+        <span class="demo-label">Client Project</span>
+                    <img class="client-project-logo" src="/images/clients/mutiarawedding.jpeg" alt="Logo Mutiara Wedding" width="180" height="180" loading="lazy">
+            <span class="client-project-domain">mutiarawedding.netlify.app</span>
+            </div>
+    <div class="portfolio-info">
+        <div><p>Wedding &amp; Bridal</p><h3>Mutiara Wedding</h3></div>
+                    <a href="https://mutiarawedding.netlify.app/" class="round-link" target="_blank" rel="noopener noreferrer" aria-label="Lihat website Mutiara Wedding (tab baru)">Lihat Website<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+            </div>
+    <p class="portfolio-description">Website Mutiara Wedding untuk memperkenalkan bisnis dan layanan pernikahan.</p>
+        </article>
+</div>
+    </div>
+</section>
+        <section id="tentang" class="section digital-about">
+    <div class="container digital-about-layout">
+        <p class="eyebrow">TENTANG KAMARWEB</p>
+        <div><h2>Berangkat dari cara<br><em>bisnis Anda bekerja.</em></h2><p class="digital-about-lead">Kamarweb Indonesia adalah Wedding Digital Solution untuk MUA, bridal, dekorator, dan pemilik rental kebaya. Kami merancang kebutuhan digital dari cara Anda memperkenalkan layanan sampai mengelola pertanyaan calon klien.</p>
+            <div class="digital-principles"><div><h3>Kenali kebutuhan</h3><p>Kita bahas layanan, koleksi, dan informasi yang dibutuhkan pelanggan Anda.</p></div><div><h3>Sepakati cakupan</h3><p>Halaman, fitur, dan biaya dijelaskan dalam penawaran sebelum pengerjaan.</p></div><div><h3>Kembangkan bertahap</h3><p>Mulai dari kebutuhan utama, dengan opsi pengembangan dan perawatan sesuai kesepakatan.</p></div></div>
+        </div>
+    </div>
+</section>
+        <section class="section digital-operations" id="integrasi" aria-labelledby="operations-title">
+    <div class="container digital-operations-layout">
+        <figure class="digital-wedding-photo"><img src="/images/bridal-preparation.png" alt="Ilustrasi pengantin berkebaya saat perias mengaplikasikan makeup" width="1122" height="1402" loading="lazy"><figcaption>Persiapan di balik hari istimewa.</figcaption></figure>
+        <div class="digital-operations-copy"><p class="eyebrow">DARI TAMPILAN KE PENGELOLAAN</p><h2 id="operations-title">Rapi di depan.<br><em>Terarah di belakang.</em></h2><p>Website memperkenalkan layanan Anda. Katalog, halaman admin, dan alur reservasi membantu menghubungkan informasi tersebut dengan kegiatan bisnis sehari-hari.</p>
+            <dl><div><dt>Katalog &amp; produk</dt><dd>Informasi koleksi tersusun agar mudah diperbarui.</dd></div><div><dt>Pertanyaan &amp; reservasi</dt><dd>Calon klien memiliki jalur yang jelas untuk menghubungi Anda.</dd></div><div><dt>Integrasi sesuai kebutuhan</dt><dd>Fitur tambahan dibahas berdasarkan alur kerja dan dukungan sistem yang digunakan.</dd></div></dl>
+            <a href="#kontak" class="text-link">Bahas kebutuhan pengelolaan<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+            <p class="digital-scope-note">Dashboard dan integrasi khusus mengikuti cakupan penawaran, tidak otomatis termasuk dalam setiap paket.</p>
+        </div>
+    </div>
+</section>
+        <section id="proses" class="section process-section"><div class="container">
+    <div class="section-top"><div class="section-heading">
+    <p class="eyebrow"><span></span>JELAS DI SETIAP LANGKAH</p>
+    <h2>Bagaimana Kami Bekerja?</h2>
+        
+</div>
+<p>Dari percakapan pertama hingga website online, Anda tahu apa yang sedang kami kerjakan dan apa langkah berikutnya.</p></div>
+    <ol class="process-grid"><li><span class="step-number">01</span><h3>Konsultasi</h3><p>Kita mulai dari cerita, kebutuhan, dan tujuan bisnis Anda.</p></li><li><span class="step-number">02</span><h3>Perencanaan</h3><p>Menyepakati struktur, fitur, teknologi, dan ruang lingkup.</p></li><li><span class="step-number">03</span><h3>UI/UX Design</h3><p>Merancang pengalaman yang selaras dengan karakter brand.</p></li><li><span class="step-number">04</span><h3>Development</h3><p>Mengubah desain menjadi website dan fitur yang berfungsi.</p></li><li><span class="step-number">05</span><h3>Testing</h3><p>Memeriksa fungsi dan tampilan di berbagai perangkat.</p></li><li><span class="step-number">06</span><h3>Launch</h3><p>Menyiapkan website agar dapat diakses oleh pelanggan.</p></li><li><span class="step-number">07</span><h3>Support</h3><p>Melanjutkan perawatan sesuai kesepakatan proyek.</p></li></ol>
+    <div class="process-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5a9 9 0 1 1 16.5-4.5Z"/><path d="M8 9h8m-8 4h5"/></svg>
+<span>Kolaboratif dari awal. Transparan sepanjang perjalanan.</span></div>
+</div></section>
+        <section id="paket" class="section pricing-section"><div class="container">
+    <div class="section-heading center-heading">
+    <p class="eyebrow"><span></span>03 / PAKET WEBSITE</p>
+    <h2>Mulai dengan fondasi digital Anda.</h2>
+    <p class="section-description">Pilihan paket website untuk memperkenalkan bisnis Anda. Kebutuhan katalog, dashboard, dan alur reservasi khusus dibahas dalam cakupan penawaran.</p>    
+</div>
+    <div class="pricing-grid">
+                                <article class="pricing-card ">
+                <p class="package-tag">Mulai tampil profesional</p>
+                <h3>Starter</h3>
+                <p>Perkenalkan bisnis dan tampilkan portofolio pilihan, lengkap dengan tombol konsultasi WhatsApp.</p>
+                <div class="package-price package-price-fixed">
+                                            <div class="package-price-comparison">
+                            <span class="sr-only">Harga normal</span><s>Rp1.000.000</s>
+                            <span class="package-discount">Diskon 45,1%</span>
+                        </div>
+                        <span class="sr-only">Harga setelah diskon</span>
+                                                                Rp549.000
+                                                    <span class="package-savings">Hemat Rp451.000</span>
+                                                            </div>
+                <p class="package-bonus"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+<span>Termasuk <strong>pendaftaran vendor gratis</strong> di Nikahub</span></p>
+                <a href="#kontak" class="button button-outline" data-package="Starter">Ambil Promo Starter<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+                <ul><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Domain termasuk</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Profil dan informasi layanan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Galeri portofolio pilihan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Tampilan nyaman di mobile</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Tombol konsultasi WhatsApp</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Pendaftaran vendor gratis di Nikahub</li></ul>
+            </article>
+                                <article class="pricing-card featured">
+                <p class="package-tag">Tampil lebih lengkap</p>
+                <h3>Business</h3>
+                <p>Lengkapi website dengan rincian paket layanan, galeri, dan jalur pertanyaan melalui WhatsApp.</p>
+                <div class="package-price package-price-fixed">
+                                                                Rp1.549.000
+                                                    <span>Harga paket pembuatan website</span>
+                                                            </div>
+                <p class="package-bonus"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+<span>Termasuk <strong>pendaftaran vendor gratis</strong> di Nikahub</span></p>
+                <a href="#kontak" class="button button-primary" data-package="Business">Pilih Paket Business<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+                <ul><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Domain termasuk</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Hosting termasuk</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Halaman layanan dan paket</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Galeri sesuai identitas brand</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Pertanyaan dan permintaan reservasi via WhatsApp</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Fondasi SEO &amp; performa</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Opsi pengelolaan konten</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Pendaftaran vendor gratis di Nikahub</li></ul>
+            </article>
+                                <article class="pricing-card ">
+                <p class="package-tag">Sesuai alur layanan Anda</p>
+                <h3>Custom</h3>
+                <p>Rancang katalog atau alur reservasi sesuai kebutuhan operasional bisnis Anda.</p>
+                <div class="package-price ">
+                                                                Sesuai kebutuhan
+                        <span>Penawaran setelah konsultasi</span>
+                                    </div>
+                <p class="package-bonus"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+<span>Termasuk <strong>pendaftaran vendor gratis</strong> di Nikahub</span></p>
+                <a href="#kontak" class="button button-outline" data-package="Custom">Diskusikan Kebutuhan<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+                <ul><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Perencanaan kebutuhan website</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Galeri dan katalog khusus</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Alur pertanyaan atau permintaan reservasi</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Integrasi sesuai kebutuhan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Pengembangan bertahap</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m5 12 4 4L19 6"/></svg>
+Pendaftaran vendor gratis di Nikahub</li></ul>
+            </article>
+            </div>
+    <p class="pricing-note">Starter termasuk domain. Business termasuk domain dan hosting. Jenis domain, spesifikasi hosting, masa layanan, biaya perpanjangan, dan fitur tambahan dijelaskan dalam penawaran sebelum pengerjaan.</p>
+    <aside class="nikahub-benefit" aria-labelledby="nikahub-benefit-title">
+        <div class="nikahub-benefit-copy">
+            <p class="eyebrow"><span></span>BENEFIT KHUSUS KLIEN KAMARWEB</p>
+            <h3 id="nikahub-benefit-title">Jadi Klien Kamarweb, Daftar Vendor Gratis di Nikahub.</h3>
+            <p>Gunakan jasa pembuatan website Kamarweb dan dapatkan pendaftaran vendor gratis di Nikahub untuk bisnis wedding Anda.</p>
+            <div class="nikahub-benefit-actions">
+                <a href="#kontak" class="button button-dark">Konsultasikan Benefit Nikahub<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+                <a href="https://nikahub.id/" class="text-link" target="_blank" rel="noopener noreferrer">Kenali Nikahub <span class="sr-only">(tab baru)</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a>
+            </div>
+            <p class="nikahub-benefit-note">Gratis berlaku untuk pendaftaran vendor di Nikahub setelah menggunakan jasa Kamarweb. Pembuatan website tetap berbayar sesuai penawaran.</p>
+        </div>
+        <div class="nikahub-benefit-summary">
+            <span class="nikahub-benefit-brand">Nikahub</span>
+            <span class="nikahub-benefit-label">PENDAFTARAN VENDOR</span>
+            <span class="nikahub-free-tag"><span>GRATIS</span></span>
+            <p>Khusus pengguna jasa pembuatan website Kamarweb.</p>
+        </div>
+    </aside>
+</div></section>
+        <section id="faq" class="section faq-section"><div class="container faq-grid"><div class="faq-intro"><div class="section-heading">
+    <p class="eyebrow"><span></span>SEBELUM KITA MULAI</p>
+    <h2>Masih ada pertanyaan?</h2>
+    <p class="section-description">Beberapa hal yang mungkin ingin Anda ketahui sebelum membangun website.</p>    
+</div>
+<a href="#kontak" class="text-link">Tanyakan langsung kepada kami<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</a></div><div class="faq-list"><details name="faq"><summary><span><small>01</small>Bagaimana mendapatkan pendaftaran vendor gratis di Nikahub?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Pendaftaran vendor di Nikahub gratis setelah Anda menggunakan jasa pembuatan website Kamarweb. Benefit ini tersedia untuk paket Starter, Business, dan Custom. Pembuatan website tetap berbayar sesuai penawaran. Detail pendaftaran dapat dibahas saat konsultasi.</p></details><details name="faq"><summary><span><small>02</small>Berapa lama pembuatan website?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Waktu pengerjaan tergantung jenis website, jumlah halaman, fitur, kesiapan konten, dan kompleksitas proyek. Estimasi akan dibahas setelah konsultasi kebutuhan.</p></details><details name="faq"><summary><span><small>03</small>Apakah desain website bisa custom?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Ya. Desain dapat disesuaikan dengan karakter bisnis wedding Anda, mulai dari MUA, dekorasi, hingga rental kebaya.</p></details><details name="faq"><summary><span><small>04</small>Apakah website bisa terhubung ke WhatsApp?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Ya, website dapat dilengkapi tombol WhatsApp dengan pesan awal yang disesuaikan.</p></details><details name="faq"><summary><span><small>05</small>Apakah bisa dibuat sistem booking?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Bisa. Calon klien dapat diarahkan untuk menanyakan ketersediaan tanggal atau reservasi melalui WhatsApp. Fitur booking khusus dapat direncanakan sesuai alur bisnis Anda.</p></details><details name="faq"><summary><span><small>06</small>Apakah website bisa terintegrasi dengan CRM?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Bisa, selama sistem CRM atau API yang digunakan mendukung integrasi. Ruang lingkupnya disepakati sesuai kebutuhan proyek.</p></details><details name="faq"><summary><span><small>07</small>Apakah website responsive?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Ya, website dirancang responsive agar nyaman digunakan di desktop, tablet, dan smartphone.</p></details><details name="faq"><summary><span><small>08</small>Apakah tersedia maintenance?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Ya, tersedia opsi maintenance dan support. Cakupan dan periode layanan disesuaikan dengan kebutuhan dan kesepakatan.</p></details><details name="faq"><summary><span><small>09</small>Apakah bisa menggunakan domain sendiri?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Ya, Anda dapat menggunakan domain yang sudah dimiliki. Akses pengaturan domain diperlukan untuk proses penyambungan.</p></details><details name="faq"><summary><span><small>10</small>Apakah hosting termasuk?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Hosting dan domain termasuk dalam paket Business. Paket Starter sudah termasuk domain, tetapi belum termasuk hosting. Jenis domain, spesifikasi hosting, masa layanan, dan biaya perpanjangan dijelaskan dalam penawaran.</p></details><details name="faq"><summary><span><small>11</small>Bagaimana proses pembayarannya?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 5v14M5 12h14"/></svg>
+</summary><p>Tahapan dan ketentuan pembayaran dijelaskan dalam penawaran resmi sebelum proyek dimulai.</p></details></div></div></section>
+        <section id="kontak" class="section contact-section">
+    <div class="container contact-grid">
+        <div>
+            <div class="section-heading">
+    <p class="eyebrow"><span></span>MULAI PERCAKAPAN</p>
+    <h2>Apa yang ingin Anda kembangkan?</h2>
+    <p class="section-description">Ceritakan bisnis wedding Anda. Kita bahas kebutuhan website, katalog, pengelolaan, atau alur reservasi yang sesuai.</p>    
+</div>
+            <div class="contact-channel"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5a9 9 0 1 1 16.5-4.5Z"/><path d="m8 7 2 3-1 1c1 2 2 3 4 4l1-1 3 1c-1 4-5 2-8-1S5 7 8 7Z"/></svg>
+</span><div><h3>Konsultasi melalui WhatsApp</h3><p>Mulai dari layanan yang Anda tawarkan dan kebutuhan digitalnya.</p><a class="button button-text"
+   href="https://wa.me/6283144509988?text=Halo%20Kamarweb%20Indonesia%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website."  target="_blank" rel="noopener noreferrer"    >
+     Diskusikan kebutuhan Anda<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+ </a>
+</div></div>
+                    </div>
+        <form id="inquiry-form" class="contact-form" action="https://wa.me/6283144509988" method="GET">
+    <noscript><p>Aktifkan JavaScript untuk menyusun pesan dari formulir, atau gunakan tombol WhatsApp di samping.</p></noscript>
+    <div class="form-heading"><h3>Mari kenalan dengan bisnis Anda.</h3><p>Isi formulir ini untuk membahas solusi digital yang Anda butuhkan. Untuk katalog atau dashboard, ceritakan detailnya pada kolom pesan.</p></div>
+    <div id="form-status" class="form-status " role="status" aria-live="polite" tabindex="-1"  hidden ></div>
+    <div class="form-grid">
+                <div class="form-field"><label for="name">Nama <span>*</span></label><input id="name" name="name" type="text" placeholder="Nama lengkap Anda" autocomplete="name" maxlength="120" value="" required aria-describedby="name-error"  ><p id="name-error" class="field-error"></p></div>
+                <div class="form-field"><label for="business">Nama Bisnis <span>*</span></label><input id="business" name="business" type="text" placeholder="Nama bisnis wedding Anda" autocomplete="organization" maxlength="160" value="" required aria-describedby="business-error"  ><p id="business-error" class="field-error"></p></div>
+                <div class="form-field"><label for="whatsapp">Nomor WhatsApp <span>*</span></label><input id="whatsapp" name="whatsapp" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel" maxlength="16" value="" required aria-describedby="whatsapp-error"  pattern="\+?[0-9]{8,15}" inputmode="tel"  ><p id="whatsapp-error" class="field-error"></p></div>
+                <div class="form-field"><label for="email">Email <span>*</span></label><input id="email" name="email" type="email" placeholder="Email aktif Anda" autocomplete="email" maxlength="254" value="" required aria-describedby="email-error"  ><p id="email-error" class="field-error"></p></div>
+                <div class="form-field"><label for="website_type">Jenis Website <span>*</span></label><select id="website_type" name="website_type" required aria-describedby="website_type-error"><option value="">Pilih kebutuhan Anda</option><option value="Website MUA &amp; Makeup Artist" >Website MUA &amp; Makeup Artist</option><option value="Website Dekorasi Wedding" >Website Dekorasi Wedding</option><option value="Website Rental Kebaya" >Website Rental Kebaya</option><option value="Website Bridal &amp; Wedding Planner" >Website Bridal &amp; Wedding Planner</option><option value="Landing Page Paket Wedding" >Landing Page Paket Wedding</option><option value="Katalog &amp; Booking Wedding" >Katalog &amp; Booking Wedding</option><option value="Website Wedding Custom" >Website Wedding Custom</option><option value="Belum yakin, perlu konsultasi" >Belum yakin, perlu konsultasi</option></select><p id="website_type-error" class="field-error"></p></div>
+        <div class="form-field"><label for="budget">Estimasi Budget <span>*</span></label><select id="budget" name="budget" required aria-describedby="budget-error"><option value="">Pilih kisaran budget</option><option value="Belum ditentukan" >Belum ditentukan</option><option value="Di bawah Rp5 juta" >Di bawah Rp5 juta</option><option value="Rp5–10 juta" >Rp5–10 juta</option><option value="Rp10–25 juta" >Rp10–25 juta</option><option value="Di atas Rp25 juta" >Di atas Rp25 juta</option></select><p id="budget-error" class="field-error"></p></div>
+        <div class="form-field full-width"><label for="message">Ceritakan Kebutuhan Anda <span>*</span></label><textarea id="message" name="message" rows="4" minlength="10" maxlength="5000" placeholder="Ceritakan kebutuhan bisnis MUA, dekorasi wedding, atau rental kebaya Anda." required aria-describedby="message-error"></textarea><p id="message-error" class="field-error"></p></div>
+    </div>
+    <div class="honeypot" aria-hidden="true"><label for="website_url">Biarkan kolom ini kosong</label><input id="website_url" name="website_url" tabindex="-1" autocomplete="off"></div>
+    <label class="consent"><input type="checkbox" id="consent" name="consent" value="1" required aria-describedby="consent-error" ><span>Saya setuju data kontak dan pesan ini diteruskan melalui WhatsApp untuk kebutuhan konsultasi.</span></label><p id="consent-error" class="field-error"></p>
+    <button class="button button-dark submit-button" type="submit"><span>Lanjutkan ke WhatsApp</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+</button>
+    <p class="form-footnote"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+Pesan belum terkirim sampai Anda menekan Kirim di WhatsApp.</p>
+</form>
+    </div>
+</section>
+    </main>
+    <footer class="footer">
+    <div class="container footer-main">
+        <div class="footer-brand"><a class="brand" href="#home" aria-label="Kamarweb Indonesia — Home">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M5 17.5 18 7l13 10.5M9 15v14h18V15M15 29v-8h6v8" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.2 2.5"/></svg></span>
+    <span>KamarWeb<span class="brand-country">INDONESIA</span></span>
+</a>
+<p>Wedding Digital Solution untuk cara bisnis Anda bekerja.</p><span>Website · Katalog digital · Dashboard · Alur reservasi</span></div>
+        <div class="footer-links"><h3>Jelajahi Kamarweb</h3><a href="#home">Home</a><a href="#layanan">Layanan</a><a href="#portfolio">Portofolio</a><a href="#proses">Proses</a><a href="#tentang">Tentang Kami</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a></div>
+        <div class="footer-links"><h3>Mari terhubung</h3><a class="button button-text"
+   href="https://wa.me/6283144509988?text=Halo%20Kamarweb%20Indonesia%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website."  target="_blank" rel="noopener noreferrer"    >
+     WhatsApp<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 18 18 6M6 6h12v12"/></svg>
+ </a>
+                                                                                        </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Kamarweb Indonesia. All Rights Reserved.</span><a href="#home">Kembali ke atas ↑</a></div>
+</footer>
+    <a class="floating-whatsapp"
+   href="https://wa.me/6283144509988?text=Halo%20Kamarweb%20Indonesia%2C%20saya%20ingin%20konsultasi%20mengenai%20pembuatan%20website."  target="_blank" rel="noopener noreferrer"     aria-label="Konsultasi WhatsApp" >
+            <img class="consultation-portrait" src="/images/muchriel-consultation.png" alt="" width="100" height="120">
+        <span class="floating-label">Konsultasi<strong>WhatsApp</strong></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5a9 9 0 1 1 16.5-4.5Z"/><path d="m8 7 2 3-1 1c1 2 2 3 4 4l1-1 3 1c-1 4-5 2-8-1S5 7 8 7Z"/></svg>
+    </a>
+    <div class="toast" id="contact-toast" role="status" aria-live="polite" hidden>WhatsApp belum tersedia. Silakan gunakan form konsultasi di bawah.</div>
+</body>
+</html>
